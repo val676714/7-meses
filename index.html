@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros 7 Meses ❤️</title>
+    <!-- Fuentes estilo manuscrito y máquina de escribir para estética Scrapbook -->
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Courier+Prime&family=Patrick+Hand&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Reproductor de música flotante -->
+    <div class="music-player">
+        <button id="play-btn">🎵 Reproducir nuestra canción</button>
+        <audio id="bg-music" loop>
+            <source src="musica/fondo.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Portada / Encabezado -->
+    <header class="scrapbook-header">
+        <div class="tape"></div>
+        <h1>Felices 7 Meses</h1>
+        <p class="subtitle">Un pedacito de nuestra historia</p>
+
+        <!-- Contador de días juntos -->
+        <div class="counter-box">
+            <p>Llevamos juntos:</p>
+            <div id="days-counter" class="counter-numbers">Cargando tiempo...</div>
+        </div>
+    </header>
+
+    <main class="scrapbook-container">
+
+       <!-- Sección Didáctica: Mini-Quiz de Nosotros -->
+        <section class="section-quiz">
+            <h2>Juego Rápido: ¿Qué Tanto Me Conoces?</h2>
+            <p class="quiz-intro">Toca una respuesta en cada pregunta para ver qué pasa:</p>
+
+            <div class="quiz-card">
+                <p class="quiz-question">1. ¿Qué es lo que más me gusta de pasar tiempo contigo? ♥</p>
+                <div class="quiz-options">
+                    <button type="button" class="quiz-btn" onclick="responderQuiz(this, '¡Esa también! Pero sobre todo cómo haces que todo se sienta más bonito y tranquilo ✦')">Las risas y charlas largas</button>
+                    <button type="button" class="quiz-btn" onclick="responderQuiz(this, '¡Totalmente! Cada momento a tu lado se vuelve mi favorito ♥')">Simplemente estar juntos</button>
+                    <button type="button" class="quiz-btn" onclick="responderQuiz(this, '¡Acertaste! Contigo hasta lo más simple se vuelve especial ✨')">Los pequeños detalles de cada día</button>
+                </div>
+                <p class="quiz-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="quiz-card">
+                <p class="quiz-question">2. ¿Cuántos meses estamos celebrando hoy? ✧</p>
+                <div class="quiz-options">
+                    <button type="button" class="quiz-btn" onclick="responderQuiz(this, '¡Casi! Ya pasamos esa etapa y seguimos sumando ♥')">6 meses</button>
+                    <button type="button" class="quiz-btn" onclick="responderQuiz(this, '¡Siete meses llenos de historias, cariño y i love you! 🎉♥')">7 meses</button>
+                    <button type="button" class="quiz-btn" onclick="responderQuiz(this, '¡Todavía falta un poquito para eso, pero vamos por muchos más! ✦')">1 año</button>
+                </div>
+                <p class="quiz-feedback" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <!-- Sección 1: Línea de tiempo -->
+        <section class="section-timeline">
+            <h2>Nuestra Línea de Tiempo</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="date">8 de abril de 2026</span>
+                    <h3>Nuestro primer beso</h3>
+                    <p>Aún recuerdo lo nerviosa que me sentía al terminar de compartir una interacción que se sentía como entregar una parte de mí, una parte de mi confianza, a alguien con quien todavía no sabía qué me esperaba.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">Un día entero juntos</span>
+                    <h3>Nuestra primera llamada de todo el día</h3>
+                    <p>Es irónico, ya que fue como la segunda o tercera llamada que hicimos; sinceramente atrasé tanto ese momento porque no me sentía cómoda en llamada con alguien nuevo, pero contigo todo fue distinto desde el primer instante.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">Cuando la música cambió</span>
+                    <h3>Cuando todo empezó a sonar a ti</h3>
+                    <p>Fue cuando me di cuenta de que las canciones de amor me recordaban a ti, y ya hasta las de desamor me hacían pensar en lo que dolería si algún día nuestros caminos tuvieran que separarse.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 2: Galería estilo Polaroid -->
+        <section class="section-gallery">
+            <h2>Nuestros Recuerdos</h2>
+            <div class="polaroid-grid">
+                <div class="polaroid">
+                    <div class="tape"></div>
+                    <img src="fotos/foto1.jpg" alt="Recuerdo 1">
+                    <p>Nuestro primer recuerdo ✨</p>
+                </div>
+                <div class="polaroid">
+                    <div class="tape"></div>
+                    <img src="fotos/foto2.jpg" alt="Recuerdo 2">
+                    <p>Mi sonrisa favorita ❤️</p>
+                </div>
+                <div class="polaroid">
+                    <div class="tape"></div>
+                    <img src="fotos/foto3.jpg" alt="Recuerdo 3">
+                    <p>Contigo todo es mejor 🌟</p>
+                </div>
+                <div class="polaroid">
+                    <div class="tape"></div>
+                    <img src="fotos/foto4.jpg" alt="Recuerdo 4">
+                    <p>En cada rincón contigo todo se siente más bonito 🌿</p>
+                </div>
+                <div class="polaroid">
+                    <div class="tape"></div>
+                    <img src="fotos/foto5.jpg" alt="Recuerdo 5">
+                    <p>Apreciarte como si fueras arte ✨</p>
+                </div>
+                <div class="polaroid">
+                    <div class="tape"></div>
+                    <img src="fotos/foto6.jpg" alt="Recuerdo 6">
+                    <p>Siete meses y lo que aún nos falta por vivir 💙</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: Carta Interactiva -->
+        <section class="section-letter">
+            <h2>Una carta para ti</h2>
+            <div class="envelope-wrapper" id="envelope">
+                <div class="envelope-front">
+                    <p>✉️ Haz clic para abrir tu carta</p>
+                </div>
+                <div class="letter-paper hidden" id="letter-content">
+                    <h3>Hola, mi amor lindo,</h3>
+                    <p>
+                        En estos 7 meses he acumulado tantas sensaciones, experiencias y emociones que no cabrían en una simple carta. Primero que todo, quiero agradecerte por llegar hasta el fin de año conmigo, porque tu presencia y cada momento vivido cambiaron mi forma de ver el mundo y de vivir mi vida. Sinceramente estoy orgullosa de la persona en la que te has convertido y en la que me has ayudado a convertirme, porque a pesar de que hemos tenido y tendremos errores, falencias y días bajos, no hay un solo momento en el que recuerde que no hayas estado para mí.
+                    </p>
+                    <p>
+                        Sé que no soy perfecta, pero en serio me esfuerzo por darte lo que mereces y demostrarte cada día cuánto te amo y cuánto me inspiras a ser mejor para ti. Presiento que eres de esas personas que aparecen una sola vez en la vida y a las que hay que aprovechar al máximo. Aunque me entristece pensar que solo nos queda un año y pocos meses para estar juntos presencialmente, quiero prometerte que aprovecharé cada día al máximo; porque aunque sé que en algún momento llegará a pasar, me da miedo perderte, me da miedo ya no sentir tus labios ni tus brazos, que no estés ahí cuando lo necesite o que me falte tu calor para abrazarme cuando tengo frío, incertidumbre o inseguridad.
+                    </p>
+                    <p>
+                        Pero dejando atrás lo triste de eso, deseo que cada día sea más especial, tal como lo han sido hasta ahora; que yo me enamore más de tu sonrisa y tú te enamores más de la mía. Es curioso y hasta un poco confuso cómo, entre más pasan los días, siento que te vuelvo a conocer y que me vuelvo a enredar en esa risa burlona, en tu presencia, en tu voz fuerte, en tu cariño, en la calidez de tu mirada y en la forma tan linda en que me tratas.
+                    </p>
+                    <p class="signature">Te amo eterna y profundamente, mi amor. Gracias por estos 7 meses a tu lado. ❤️</p>
+                    <button id="close-letter">Cerrar carta</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 4: Preguntas y Sorpresas Interactivas -->
+        <section class="section-surprises">
+            <h2>Pequeñas Sorpresas</h2>
+            <p>Toca cada nota para descubrir qué hay detrás:</p>
+            <div class="notes-grid">
+                <div class="sticky-note" onclick="revelarSorpresa(this, 'Estoy emocionada por el futuro que nos espera, y aunque a veces me impaciente, anhelo todos los días descubrirlo a tu lado.')">
+                    <span><strong>TODAVÍA QUEDAN MUCHAS HISTORIAS ✨</strong></span>
+                </div>
+                <div class="sticky-note" onclick="revelarSorpresa(this, 'Nunca he creído tener un don especial para adivinar cómo son las personas, pero tú me haces creer que sí; desde el primer instante vi en ti a alguien con quien quería estar sin saber siquiera tu nombre, y hoy son los únicos brazos a los que quiero correr cuando siento que todo se me cae encima.')">
+                    <span><strong>MI LUGAR SEGURO 🤗</strong></span>
+                </div>
+                <div class="sticky-note" onclick="revelarSorpresa(this, 'No me considero una persona tan observadora ni detallista, pero contigo es distinto; mirarte como si fueras una pieza de museo me hace sentir un crítico enamorado, porque apreciarte es como ver el cielo. Cuando haces tus vocecitas fingidas siento que estoy con mi mejor amigo; cuando me abres puertas o me pasas al lado de la acera siento que me cuidas; cuando ríes de mis chistes tontos me siento acompañada, y cuando me cuentas tus gustos o sueños siento que hago parte de ellos. Todo eso me enamora más cada día.')">
+                    <span><strong>LOS PEQUEÑOS DETALLES 🎨</strong></span>
+                </div>
+            </div>
+        </section>
+
+       <!-- Sección Didáctica: Juego de Completar las Palabras -->
+        <section class="section-wordgame">
+            <h2>Juego: Completa las Palabras de Nosotros</h2>
+            <p class="wordgame-intro">Lee cada pista y escribe la palabra oculta para descubrir cuánto me conoces ♥ ✦:</p>
+
+            <div class="wordgame-list" id="wordgame-list"></div>
+
+            <div class="wordgame-actions">
+                <button type="button" class="wg-btn wg-check-btn" onclick="verificarPalabras()">Comprobar palabras</button>
+                <button type="button" class="wg-btn wg-reveal-btn" onclick="alternarRespuestasPalabras()">Mostrar / ocultar respuestas</button>
+            </div>
+            <p class="wordgame-status" id="wordgame-status" aria-live="polite"></p>
+        </section>
+
+<!-- Sección Dedicatoria Musical estilo App -->
+        <section class="section-dedication">
+            <h2>Una Canción Para Ti</h2>
+
+            <!-- Pantalla 1: Botón inicial con logo de Spotify -->
+            <div class="spotify-trigger-box" id="spotify-trigger">
+                <div class="tape"></div>
+                <svg class="spotify-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+                </svg>
+                <p class="trigger-title">Presiona aquí para escuchar nuestra canción dedicada</p>
+                <span class="trigger-hint">👆 Toca el ícono o esta tarjeta</span>
+            </div>
+
+            <!-- Pantalla 2: Interfaz reproductor estilo app + scrapbook -->
+            <div class="music-app-card hidden" id="music-app-screen">
+                <div class="app-top-bar">
+                    <span>REPRODUCIENDO DEDICATORIA</span>
+                    <button id="close-music-app" title="Volver">✕</button>
+                </div>
+
+                <!-- Portada estilo Polaroid -->
+                <div class="app-cover-wrapper">
+                    <div class="tape"></div>
+                    <img src="fotos/portada.jpg" alt="Portada de Contigo - Los Panchos" class="app-cover-img">
+                </div>
+
+                <!-- Título y artista -->
+                <div class="app-song-meta">
+                    <h3>Contigo</h3>
+                    <p>Los Panchos</p>
+                </div>
+
+                <!-- Texto de por qué se la dedicas -->
+                <p class="app-dedication-text">
+                    Te dedico esta canción porque expresa ese amor sutil y romántico que siento por ti, mi vida ❤️‍🩹
+                </p>
+
+                <!-- Estrofa escrita -->
+                <div class="app-lyrics-card">
+                    <span class="lyrics-badge">✨ La estrofa que te dedico:</span>
+                    <p class="app-lyrics-text">
+                        "Te puedo yo jurar ante un altar<br>
+                        Mi amor sincero<br>
+                        A todo el mundo le puedes contar<br>
+                        Que sí te quiero<br><br>
+                        Tus labios me enseñaron a sentir<br>
+                        Lo que es ternura<br>
+                        Y no me cansaré de bendecir<br>
+                        Tanta dulzura"
+                    </p>
+                </div>
+
+                <!-- Barra de progreso funcional -->
+                <div class="app-progress-area">
+                    <input type="range" id="song-progress" value="0" min="0" max="100" step="1">
+                    <div class="time-labels">
+                        <span id="current-time">0:00</span>
+                        <span id="total-duration">0:20</span>
+                    </div>
+                </div>
+
+                <!-- Controles estilo reproductor (Anterior, Play/Pausa real, Siguiente) -->
+                <div class="app-controls">
+                    <button class="ctrl-btn decorative-btn" title="Anterior">⏮️</button>
+                    <button class="ctrl-btn main-play-btn" id="app-play-pause">▶️</button>
+                    <button class="ctrl-btn decorative-btn" title="Siguiente">⏭️</button>
+                </div>
+
+                <audio id="dedication-audio" preload="metadata">
+                    <source src="musica/dedicatoria.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </section>
+
+<!-- Minijuego: Casete Pixel Art + Consola Retro de 3 Niveles -->
+<section class="section-retro-console retro-pixel-theme" id="consola-retro">
+    <h2>Consola Retro: Nuestra Aventura</h2>
+    <p class="retro-intro">Oprime el casete para EMPEZAR ♥ ✦:</p>
+
+    <!-- Pantalla previa: Casete en Pixel Art -->
+    <div class="cassette-stage" id="cassette-stage">
+        <button type="button" class="cassette-btn" id="cassette-trigger" aria-label="Insertar casete pixel art para abrir el juego">
+            <div class="pixel-cassette" aria-hidden="true">
+                <div class="cassette-top-notch"></div>
+                <div class="cassette-label">
+                    <span class="cassette-label-top">7 MESES • PIXEL</span>
+                    <div class="cassette-window">
+                        <span class="reel left-reel"></span>
+                        <span class="tape-strip"></span>
+                        <span class="reel right-reel"></span>
+                    </div>
+                    <span class="cassette-label-bottom">VAL & ADRI ♥</span>
+                </div>
+                <div class="cassette-bottom-teeth">
+                    <span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+            <span class="cassette-cta">▶ OPRIME EL CASETE</span>
+        </button>
+    </div>
+
+    <!-- Pantalla de carga retro -->
+    <div class="retro-loading-screen hidden" id="retro-loading-screen" aria-live="polite">
+        <p class="retro-loading-title">CARGANDO CARTUCHO...</p>
+        <div class="retro-loading-bar-frame">
+            <div class="retro-loading-bar-fill" id="retro-loading-bar-fill"></div>
+        </div>
+        <span class="retro-loading-sub">VAL & ADRI • 7 MESES</span>
+    </div>
+
+    <!-- Portada del juego con botón Empezar -->
+    <div class="retro-title-screen hidden" id="retro-title-screen">
+        <div class="retro-screen-frame">
+            <div class="retro-screen">
+                <img src="fotos/portadacaset.jpg" alt="Portada Consola Retro Val y Adri" class="retro-pixel-img" id="retro-cover-img">
+                <div class="retro-scanlines" aria-hidden="true"></div>
+            </div>
+        </div>
+        <h3 class="retro-cover-heading">VAL & ADRI: 7 MESES</h3>
+        <p class="retro-cover-sub">RESPONDE CADA RETO PARA DESBLOQUEAR LOS 3 NIVELES</p>
+        <button type="button" class="retro-start-btn" id="retro-start-btn">▶ EMPEZAR</button>
+    </div>
+
+    <!-- Reto de pregunta con barra horizontal -->
+    <div class="retro-question-screen hidden" id="retro-question-screen">
+        <div class="retro-topbar">
+            <span class="retro-badge" id="retro-q-step">RETO 1 / 3</span>
+            <span class="retro-unlocked-count" id="retro-q-target">PARA NIVEL 1</span>
+        </div>
+
+        <h3 class="retro-question-text" id="retro-question-text">¿PREFIERES EL CAFÉ FRÍO O CALIENTE?</h3>
+        <p class="retro-question-hint">ARRASTRA EL PUNTO DEL CENTRO A UN EXTREMO</p>
+
+        <div class="retro-slider-row">
+            <span class="retro-ext-icon" id="retro-left-icon" title="Extremo izquierdo">❄</span>
+
+            <div class="retro-h-track" id="retro-h-track" role="slider" aria-label="Medidor de respuesta" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                <div class="retro-h-center-mark" aria-hidden="true"></div>
+                <div class="retro-h-knob" id="retro-h-knob" aria-hidden="true"></div>
+            </div>
+
+            <span class="retro-ext-icon" id="retro-right-icon" title="Extremo derecho">🔥</span>
+        </div>
+
+        <div class="retro-error-x hidden" id="retro-error-x" aria-live="assertive">✕</div>
+    </div>
+
+    <!-- Consola retro (aparece al superar cada pregunta de nivel) -->
+    <div class="retro-console-body hidden" id="retro-console-body">
+        <div class="retro-topbar">
+            <span class="retro-badge" id="retro-level-indicator">NIVEL 1 / 3</span>
+            <span class="retro-score" id="retro-score">♥ +67 PTS</span>
+            <span class="retro-unlocked-count" id="retro-unlocked-count">★ 1/3</span>
+        </div>
+
+        <div class="retro-screen-frame">
+            <div class="retro-screen" id="retro-screen">
+                <img src="fotos/val-triste.jpg" alt="1. Val triste sin su bebé" class="retro-pixel-img" id="retro-img">
+                <div class="retro-scanlines" aria-hidden="true"></div>
+            </div>
+        </div>
+
+        <div class="retro-info-box">
+            <div class="retro-info-header">
+                <span class="retro-char-tag" id="retro-char-name">Val</span>
+                <span class="retro-status-pill" id="retro-unlock-pill">DESBLOQUEADO ✦</span>
+            </div>
+            <h3 class="retro-level-title" id="retro-level-title">1. Val triste sin su bebé</h3>
+            <p class="retro-level-msg" id="retro-level-msg">Cuando falta mi bb, todo se vuelve toste :( ♥</p>
+        </div>
+
+        <div class="retro-controls" role="group" aria-label="Niveles de la consola retro">
+            <button type="button" class="retro-lvl-btn active" data-level="0">Nivel 1: Val</button>
+            <button type="button" class="retro-lvl-btn" data-level="1">Nivel 2: Adrián</button>
+            <button type="button" class="retro-lvl-btn" data-level="2">Nivel 3: Val & Adri</button>
+        </div>
+
+        <button type="button" class="retro-next-challenge-btn" id="retro-next-challenge-btn">
+            SIGUIENTE RETO →
+        </button>
+
+        <p class="retro-complete-banner hidden" id="retro-complete-banner">
+            ¡Aventura completada! Desbloqueaste los 3 momentos de Val & Adri ✦ ♥ i love you
+        </p>
+    </div>
+</section>
+
+        <!-- Cierre especial de 7 meses -->
+        <section class="section-finale">
+            <button type="button" class="te-amo-btn" id="te-amo-trigger">TE AMO</button>
+            <span class="finale-hint">👆 Toca aquí para celebrar con confeti y estrellas</span>
+            <p class="gracias-siete-meses">Gracias por los 7 meses, amor</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
